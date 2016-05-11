@@ -11,11 +11,11 @@
 
 * ####Beams
 
-     > Beams are the representation of events that are published / received over your event-driven codebase. A single beam can carry multiple properties which can be any type of data.
+     > Beams are the representation of events that are published / received over your event-driven codebase. A single beam can be emitted by a Pulsar and can carry multiple properties which can be any type of data. 
 
 * ####Observers
 
-     > Lorem ipsum loren
+     > Observers gives the ability to keep track of beams that are emitted by Pulsars. Each Observer provides a way to access callbacks which are triggered when beams are captured from a specific pulsar .
 
 * ####Clusters
 
