@@ -21,3 +21,6 @@
 
      > Observers gives the ability to keep track of beams that are emitted by Pulsars. Each observer provides a way to access callbacks which are triggered when beams are captured from a specific pulsar cluster.
 
+##III. Usage
+
+
