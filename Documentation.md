@@ -7,6 +7,17 @@
 
 * ####Pulsars
 
+     > Pulsar, short for pulsating radio star, is the part of this event system that allows events to be published. Each Pulsar provides methods to instantly create and send customized events which are defined based on your game architecture.
+
+* ####Beams
+
+     > Beams are the representation of events that are published / received over your event-driven codebase. A single beam can carry multiple properties which can be any type of data.
+
+* ####Observers
+
      > Lorem ipsum loren
-  
-***
+
+* ####Clusters
+
+     > Lorem ipsum loren
+
